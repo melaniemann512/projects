@@ -1,0 +1,30 @@
+I'm creating a web site for a beach sandwhich shop. Help me come up with a name, a menu and help me build the site. Here are the instructions for the site.
+
+1.Create a home page for a restaurant.
+2.Save it as index.html in a folder named Project (case sensitive).
+3.Your home page must have these requirements:
+a.A title across the top with an image as background.
+b.Navigation links to other pages in the site.
+c.An image on the home page.
+d.An explanation of the restaurant and the kind of service to expect.
+4.Add a link to a page called Menu
+a.Create the menu page using a table.
+b.Your menu page must also have a title, but it must be smaller than the home pagetitle.
+c.Your menu page must have the same navigation bar as the home page and link toall pages in the site.
+d.The table must be populated using JavaScript written in a separate file calledmenu.js in the Project folder.
+e.You must have at least 5 images of items and their prices in the table.
+f.The table must have a column for the images, item name, and price. (3 Columns)
+g.You must use a numeric array to store the prices and a string array to store theimage files.
+h.Use examples, in the textbook, to help you design your restaurant.
+5.Add a link called Specials to your restaurant site that opens a new window whenclicked.
+a.Your Specials page should list the current specials with images and have a closewindow button.
+b.Your Specials page must have at least 5 items, including images and prices in atable.
+c.The table must have a column for the images, item name, and price. (3 Columns)
+d.You must use a numeric array to store the prices and a string array to store theimage files.
+e.The table must be populated using JavaScript written in a separate file calledspecials.js in the Project folder
+6.Create a banner ad for your home page.
+a.Your banner ad should contain 4 different images that change at an interval of 3
+seconds (3000 milliseconds).
+b.Your banner should be at the top of the home page similar to the ACC homepage.
+c.All images used for this project must be stored in a folder called images in theproject folder
+7.Add a link called Today’s Specials that is a form of your menu. Use HTML to create the forms if you prefer. To create the form, put an open form tag above your first item on the menu and a close form tag below the last item on the menu.8.Add text boxes to your Today’s Specials page next to each item sold.9.Add a button (which must be inside the same form tags, that when pressed calls a JavaScript function called calculate (placed in a separate file called calculate.js) that will calculate the order according to the number of items sold.a.The calculation multiplies the number of items ordered by the price for one item, and then by the sales tax (8.25%).b.Use an alert box to show the total of the order written to 2 decimal places.c.Your calculations should include all items purchased on the page.

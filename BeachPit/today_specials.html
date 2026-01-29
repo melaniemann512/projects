@@ -1,0 +1,39 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Beach Pit - Today’s Specials</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="calculate.js.txt" defer></script>
+</head>
+<body>
+    <header style="background-image: url('images/BeachPit_bg.png');">
+        <h2>Today’s Specials</h2>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="specials.html" target="_blank">Specials</a></li>
+            <li><a href="today_specials.html">Today’s Specials</a></li>
+        </ul>
+    </nav>
+    <main>
+        <form id="orderForm">
+            <table id="specialsTable">
+                <thead>
+                    <tr>
+                        <th>Image</th>
+                        <th>Item</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+            <button type="button" onclick="calculate()">Calculate Total</button>
+        </form>
+    </main>
+</body>
+</html>

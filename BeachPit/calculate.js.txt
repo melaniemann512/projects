@@ -1,0 +1,40 @@
+const menuItems = [
+    { name: "Brisket (1/2 lb)", image: "images/Brisket.png", price: 17.00 },
+    { name: "St. Louis Pork Ribs (1/2 lb)", image: "images/Ribs.png", price: 14.50 },
+    { name: "Pulled Pork (1/2 lb)", image: "images/PulledPork.png", price: 13.50 },
+    { name: "Smoked Turkey (1/2 lb)", image: "images/Turkey.png", price: 15.00 },
+    { name: "Smoked Half Chicken", image: "images/Chicken.png", price: 13.75 },
+    { name: "Brisket Sandwhich", image: "images/BrisketSandwhich.png", price: 12.99 },
+    { name: "Club Sandwhich", image: "images/ClubSandwhich.png", price: 11.99 },
+    { name: "Pulled Porker", image: "images/PulledPorkSandwhich.png", price: 11.99 },
+    { name: "Brisket Burger", image: "images/BrisketBurger.png", price: 10.99 },
+    { name: "Family Platter", image: "images/FamilyPlatter.png", price: 79.99 }
+];
+
+
+window.onload = function() {
+    const tbody = document.querySelector("#specialsTable tbody");
+    menuItems.forEach(item => {
+        const row = document.createElement("tr");
+        row.innerHTML = `
+            <td><img src="${item.image}" alt="${item.name}" width="100"></td>
+            <td>${item.name}</td>
+            <td>$${item.price.toFixed(2)}</td>
+			<td><input type="number" min="0" value="0" class="quantity" data-price="${item.price.toFixed(2)}"></td>
+        `;
+        tbody.appendChild(row);
+    });
+};
+
+function calculate() {
+    const quantities = document.querySelectorAll(".quantity");
+    let subtotal = 0;
+    quantities.forEach(input => {
+        const quantity = parseInt(input.value) || 0;
+        const price = parseFloat(input.getAttribute("data-price"));
+        subtotal += quantity * price;
+    });
+    const tax = subtotal * 0.0825; // 8.25% sales tax
+    const total = subtotal + tax;
+    alert(`Total: $${total.toFixed(2)}`);
+}

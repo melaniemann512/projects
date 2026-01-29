@@ -1,0 +1,23 @@
+const specialItems = [
+    { name: "Brisket Sandwhich", image: "images/BrisketSandwhich.png", price: 12.99 },
+    { name: "Club Sandwhich", image: "images/ClubSandwhich.png", price: 11.99 },
+    { name: "Pulled Porker", image: "images/PulledPorkSandwhich.png", price: 11.99 },
+    { name: "Brisket Burger", image: "images/BrisketBurger.png", price: 10.99 },
+    { name: "Family Platter", image: "images/FamilyPlatter.png", price: 79.99 }
+];
+
+const prices = [11.99, 14.99, 9.99, 8.99, 10.49];
+const images = ["images/crab_cake.jpg", "images/lobster_roll.jpg", "images/fish_tacos.jpg", "images/chicken_salad.jpg", "images/clam_chowder.jpg"];
+
+window.onload = function() {
+    const tbody = document.querySelector("#specialsTable tbody");
+    specialItems.forEach(item => {
+        const row = document.createElement("tr");
+        row.innerHTML = `
+            <td><img src="${item.image}" alt="${item.name}" width="100"></td>
+            <td>${item.name}</td>
+            <td>$${item.price.toFixed(2)}</td>
+        `;
+        tbody.appendChild(row);
+    });
+};

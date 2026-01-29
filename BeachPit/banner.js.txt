@@ -1,0 +1,19 @@
+const bannerImages = [
+    "images/Banner1.png",
+    "images/Banner2.png",
+    "images/Banner3.png",
+    "images/Banner4.png",
+    "images/Banner5.png",
+    "images/Banner6.png"
+];
+
+let currentImage = 0;
+
+function changeBanner() {
+    const banner = document.getElementById("bannerImage");
+    currentImage = (currentImage + 1) % bannerImages.length;
+    banner.src = bannerImages[currentImage];
+    banner.alt = `Banner ${currentImage + 1}`;
+}
+
+setInterval(changeBanner, 3000);

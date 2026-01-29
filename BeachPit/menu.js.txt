@@ -1,0 +1,23 @@
+const menuItems = [
+    { name: "Brisket (1/2 lb)", image: "images/Brisket.png", price: 17.00 },
+    { name: "St. Louis Pork Ribs (1/2 lb)", image: "images/Ribs.png", price: 14.50 },
+    { name: "Pulled Pork (1/2 lb)", image: "images/PulledPork.png", price: 13.50 },
+    { name: "Smoked Turkey (1/2 lb)", image: "images/Turkey.png", price: 15.00 },
+    { name: "Smoked Half Chicken", image: "images/Chicken.png", price: 13.75 }
+];
+
+const prices = [8.99, 7.49, 10.99, 9.49, 8.49];
+const images = ["images/surfers_turkey.jpg", "images/veggie_wrap.jpg", "images/shrimp_poboy.jpg", "images/pulled_pork.jpg", "images/tuna_melt.jpg"];
+
+window.onload = function() {
+    const tbody = document.querySelector("#menuTable tbody");
+    menuItems.forEach(item => {
+        const row = document.createElement("tr");
+        row.innerHTML = `
+            <td><img src="${item.image}" alt="${item.name}" width="100"></td>
+            <td>${item.name}</td>
+            <td>$${item.price.toFixed(2)}</td>
+        `;
+        tbody.appendChild(row);
+    });
+};
